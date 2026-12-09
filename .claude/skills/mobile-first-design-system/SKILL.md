@@ -199,7 +199,8 @@ Também [NORMA]: imagem informativa com `alt`; ícone decorativo com `aria-hidde
 - O usuário entende em 5 segundos: **o que é, para quem é, o que fazer**. [EVIDÊNCIA]
 - Nada que exija zoom, rolagem lateral ou toque preciso. [NORMA]/[EVIDÊNCIA]
 - Carregamento: imagem acima da dobra com `fetchpriority="high"`; o resto `loading="lazy"`; todas com `width`/`height`. Vídeo com `preload="none"` e pôster. [EVIDÊNCIA] (Vercel, CLS)
-- Animação só de `transform` e `opacity`, com versão sem movimento. Seção "presa" na rolagem (scroll pinning) sempre com saída natural e sem prender por mais de ~2 telas de rolagem. [EVIDÊNCIA]
+- Animação só de `transform` e `opacity`, com versão sem movimento. [EVIDÊNCIA]
+- **Nunca travar a rolagem.** Efeito de "seção presa" = só a mídia fica `position: sticky` enquanto o conteúdo (lista, texto) continua rolando normal com o dedo; o item que cruza a linha de leitura acende e troca a mídia (padrão Human/Apple). Não prender a tela inteira trocando itens por distância de rolagem: a pessoa sente que o site travou. [EVIDÊNCIA] + pedido do Rafael
 - Links de âncora rolam suave e o título de destino aparece inteiro. [EVIDÊNCIA]
 
 ## 16. Experiência de conversão
