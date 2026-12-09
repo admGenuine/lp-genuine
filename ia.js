@@ -23,6 +23,19 @@
     rows.forEach(function(r){io.observe(r);});
   }
 
+  // Depoimentos em vídeo: toca ao tocar no botão e pausa o outro
+  var vcases=document.querySelectorAll('.vcase');
+  vcases.forEach(function(fc){
+    var v=fc.querySelector('video'), b=fc.querySelector('.vplay');
+    if(!v||!b)return;
+    b.addEventListener('click',function(){
+      vcases.forEach(function(o){var ov=o.querySelector('video');if(ov&&ov!==v&&!ov.paused)ov.pause();});
+      v.controls=true; fc.classList.add('playing');
+      var pr=v.play(); if(pr&&pr.catch)pr.catch(function(){});
+    });
+    v.addEventListener('play',function(){vcases.forEach(function(o){var ov=o.querySelector('video');if(ov&&ov!==v&&!ov.paused)ov.pause();});});
+  });
+
   // Calculadora
   var ids=['cPes','cHor','cCus','cFer'], el={};
   ids.forEach(function(id){el[id]=document.getElementById(id);});
