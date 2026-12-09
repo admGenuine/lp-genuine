@@ -151,7 +151,6 @@
 .vplay:focus-visible{outline:2px solid #fff;outline-offset:3px}
 .vcase.playing .vplay{display:none}
 .balloon{position:relative;flex:1;background:#fff;color:var(--ink);border-radius:var(--r-md);padding:16px 16px 14px;display:flex;flex-direction:column;gap:8px}
-.balloon::before{content:"";position:absolute;top:-7px;left:26px;width:14px;height:14px;background:#fff;transform:rotate(45deg);border-radius:2px}
 .balloon .who{color:var(--ink-soft);font-size:12.5px;line-height:1.35}
 .balloon q{font-size:18px;line-height:1.3;font-weight:400;letter-spacing:-.01em;quotes:"“" "”"}
 .balloon .res{font-size:18px;line-height:1.25;font-weight:500;letter-spacing:-.01em}
@@ -291,7 +290,6 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   .vcase{gap:12px}
   .vplay{width:46px;height:46px;margin:-23px 0 0 -23px}
   .balloon{padding:12px 12px 11px;gap:6px;border-radius:12px}
-  .balloon::before{left:18px;width:12px;height:12px;top:-6px}
   .balloon .who{font-size:12px}
   .balloon q,.balloon .res{font-size:15px;line-height:1.3}
   .balloon .by{font-size:12px}
