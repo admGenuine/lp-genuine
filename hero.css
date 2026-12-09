@@ -80,21 +80,11 @@
 @media (max-width:359px){ .prob-art .note{top:24%} }
 .prob-note{max-width:var(--measure)}
 
-/* ---------- método no celular: o mesmo gráfico horizontal, menor, com legenda ---------- */
-.bt-num,.bt-legend{display:none}
+/* ---------- método no celular: vertical, menor ---------- */
 @media (max-width:760px){
-  .bowtie-h{display:block}
-  .bowtie-v{display:none}
-  .bowtie-h .bt-stage,.bowtie-h .pz{display:none}
-  .bowtie-h .bt-num{display:inline;font-family:var(--font);font-size:46px;font-weight:var(--fw-medium);fill:var(--c-ink)}
-  .bowtie-h .bt-venda{font-size:30px}
-  .bt-legend{display:grid;gap:var(--sp-4);margin-top:var(--sp-6)}
-  .bt-legend ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(4,auto);grid-auto-flow:column;gap:var(--sp-2) var(--sp-4)}
-  .bt-legend ol li{display:flex;align-items:center;gap:var(--sp-2);font-size:var(--fs-small);line-height:var(--lh-small);color:var(--c-ink)}
-  .bt-legend ol b{flex:none;width:24px;height:24px;border-radius:50%;border:1px solid var(--c-line-strong);display:grid;place-items:center;font-size:var(--fs-caption);font-weight:var(--fw-medium)}
-  .bt-legend ol li.v b{background:var(--c-ink);border-color:var(--c-ink);border-radius:var(--sp-1);width:16px;height:24px}
-  .bt-legend ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:var(--sp-2)}
-  .bt-legend ul li{font-size:var(--fs-caption);line-height:1;padding:var(--sp-2) var(--sp-3);border-radius:var(--r-pill);background:var(--c-panel);color:var(--c-ink-soft)}
+  .bowtie-v{max-width:300px}
+  .bowtie-v .bt-stage text{font-size:17px}
+  .bowtie-v .bt-pillar.sm{font-size:16px}
 }
 
 /* ---------- como funciona no celular: mesma linha do tempo alternada do computador ---------- */
