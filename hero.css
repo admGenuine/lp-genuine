@@ -126,3 +126,10 @@
   .calc-fields label{font-size:var(--fs-small);line-height:var(--lh-small)}
   .calc-fields input{width:100%;min-height:var(--field-h);font-size:var(--field-fs)}
 }
+
+/* ---------- formulário → números → clientes: cinza contínuo, um risco, branco ---------- */
+.lead-sec{background:var(--wash-down);padding-bottom:var(--sp-10)}
+.lead-sec + .nums{background:var(--c-mist);border-bottom:1px solid var(--c-line);padding-top:var(--sp-4)}
+.nums + .clients{border-bottom:0;background:var(--c-bg)}
+.nums + .clients .h-small{font-size:var(--fs-small);color:var(--c-ink-soft);margin-bottom:var(--sp-5)}
+@media (min-width:840px){ .nums + .clients .h-small{font-size:var(--fs-body)} }

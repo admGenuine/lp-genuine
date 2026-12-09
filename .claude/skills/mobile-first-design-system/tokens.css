@@ -19,6 +19,8 @@
   --c-on-dark:#FFFFFF;
   --c-on-dark-soft:#C9CBCF; /* 12.2:1 sobre #0A0A0A */
   --wash:linear-gradient(155deg,#FBF0F0 0%,#F5F5F6 52%,#EDF2F5 100%);
+  --c-mist:#EEF1F4;         /* fim do degradê vertical; fundo de faixa contínua */
+  --wash-down:linear-gradient(180deg,#FBF0F0 0%,#F3F3F5 55%,var(--c-mist) 100%);
   --scrim:linear-gradient(180deg,rgba(10,10,10,.28) 0%,rgba(10,10,10,.30) 30%,rgba(10,10,10,.62) 55%,rgba(10,10,10,.86) 100%);
 
   /* ---------- tipografia ---------- */
