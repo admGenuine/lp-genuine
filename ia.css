@@ -159,3 +159,156 @@
 
 /* selo do hero mais longo: quebra linha no celular */
 @media (max-width:600px){.hero .pill{white-space:normal;border-radius:12px;font-size:12.5px}}
+
+/* ============================================================
+   Celular: leitura confortável, menos rolagem, toques fáceis
+   ============================================================ */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.sys-card,.btn,summary,.mobile-menu .lnk{-webkit-tap-highlight-color:transparent}
+
+@media (max-width:760px){
+  section{padding-block:60px}
+  section.tight{padding-top:52px}
+  body{font-size:16px}
+  .h2{font-size:clamp(27px,7.4vw,32px);line-height:1.14}
+  .lead{font-size:16.5px;line-height:1.55}
+  .muted{font-size:16px}
+
+  /* números */
+  .nums{padding-block:40px}
+  .nums-lead{font-size:16px;margin-bottom:12px}
+  .num{gap:6px;padding:10px 0}
+  .num strong{font-size:clamp(44px,12vw,54px)}
+  .num span{font-size:15px}
+  .nums-row .num + i + .num{border-top:1px solid #DEDEE1;padding-top:18px;margin-top:6px;width:100%}
+
+  /* problema */
+  .prob-grid{gap:36px}
+  .prob-text{gap:22px}
+  .prob-list{gap:16px}
+  .prob-list li{grid-template-columns:30px 1fr;gap:10px;padding-top:16px}
+  .prob-list h3{font-size:19px;line-height:1.3}
+  .prob-list p{font-size:15.5px;margin-top:4px}
+  .prob-note{display:grid;grid-template-columns:7px 1fr;column-gap:11px;row-gap:6px;border-radius:var(--r-md);padding:14px 16px;font-size:14px}
+  .prob-note .dot{margin-top:6px}
+  .prob-note b{grid-column:2}
+  .prob-art{aspect-ratio:1/1.02}
+  .prob-art .sheet{left:7%;top:7%;width:80%}
+  .sheet-grid i{height:22px}
+  .prob-art .note{right:5%;top:41%;width:46%;padding:11px 12px;font-size:13px}
+  .prob-art .bubble{left:6%;top:auto;padding:10px 13px;font-size:13px}
+  .prob-art .chips{left:12px;right:12px;bottom:14px;gap:5px;flex-wrap:nowrap;justify-content:center}
+  .prob-art .chips span{padding:6px 9px;font-size:12px;white-space:nowrap}
+  .prob-art .bubble{bottom:58px}
+
+  /* o sistema: lista vertical, o card tocado abre */
+  .sys-head{margin-bottom:24px;gap:10px}
+  .sys-row{flex-direction:column;overflow:visible;gap:10px;padding-bottom:0;scroll-snap-type:none}
+  .sys-card{flex:none;min-height:0;flex-direction:row;justify-content:flex-start;align-items:flex-start;gap:14px;padding:18px 18px 18px 16px;border-radius:var(--r-md)}
+  .sys-card .ic{flex:none;margin-top:1px}
+  .sys-card .txt{gap:6px}
+  .sys-card .t{font-size:16px}
+  .sys-card .d{font-size:14.5px;line-height:1.5}
+  .sys-card .q{font-size:14.5px;line-height:1.5}
+  .sys-card.on{background:linear-gradient(135deg,#DA2440 0%,#B80C26 100%)}
+  .sys-card.on .ic{stroke:#fff}
+  .sys-close{font-size:17px;margin-top:28px;line-height:1.45}
+
+  /* método */
+  .method-head{margin-bottom:28px;gap:14px}
+  .org-base{margin-top:16px;padding:16px;font-size:15px}
+
+  /* como funciona */
+  .steps-head{margin-bottom:28px;gap:10px}
+  .tl{gap:14px;padding:4px 0}
+  .tl-row{column-gap:14px}
+  .tl-row .tl-pill{justify-self:stretch;max-width:none;border-radius:18px;padding:15px 18px}
+  .tl-pill p{font-size:15px}
+  .tl-cap{font-size:12.5px;margin-bottom:2px}
+
+  /* implementação */
+  .impl-title{font-size:clamp(24px,6.6vw,28px);margin-bottom:24px}
+  .impl-grid{padding-top:22px;gap:22px}
+  .impl-grid > div{gap:10px}
+  .impl-grid > div + div{padding-top:22px}
+  .impl-grid h3{font-size:22px}
+  .impl-grid p{font-size:15.5px}
+
+  /* calculadora */
+  .calc-grid{gap:20px}
+  .calc-in{gap:16px}
+  .calc-fields{gap:12px}
+  .calc-fields label{font-size:13.5px}
+  .calc-fields input{padding:13px 14px}
+  .calc-out{padding:24px 22px;gap:16px;border-radius:var(--r-md)}
+  .calc-out div + div{padding-top:16px}
+  .calc-out span{font-size:14px}
+  .calc-out strong{font-size:clamp(32px,9vw,40px)}
+  .calc-out p{font-size:15.5px}
+  .calc-out .btn{justify-self:stretch;justify-content:space-between}
+
+  /* para quem é */
+  .fit-head{margin-bottom:24px;gap:8px}
+  .fit-yes h3,.fit-no h3{font-size:22px}
+  .fit-yes,.fit-no{gap:10px}
+  .fit-grid li{font-size:16px;padding:14px 0;gap:12px;line-height:1.4}
+
+  /* cases */
+  .cases .h2{margin-bottom:28px}
+  .presto{padding:14px 14px 22px;gap:20px}
+  .presto-body{gap:14px;padding-inline:6px}
+  .presto blockquote{font-size:19.5px;line-height:1.4}
+  .cases .tags{font-size:12.5px;gap:6px}
+  .cases .tags span{padding:5px 11px}
+  .case-duo{gap:14px;margin-top:14px}
+  .case-card{gap:14px}
+  .case-card .big{font-size:clamp(28px,8vw,34px);line-height:1.1}
+  .case-card p{font-size:15.5px}
+  .case-card .case-video{height:400px}
+
+  /* quem somos */
+  .about-grid{gap:28px}
+  .about-text{gap:16px}
+  .about-text p{font-size:16px}
+  .photos{gap:10px}
+
+  /* perguntas frequentes */
+  .faq-grid{gap:20px}
+  summary{font-size:17px;line-height:1.4;padding:18px 40px 18px 0}
+  details p{font-size:15.5px;padding-bottom:18px}
+
+  /* blog */
+  .section-head{margin-bottom:24px}
+  .posts{gap:32px}
+  .post{gap:10px}
+  .post h3{font-size:20px;line-height:1.3}
+  .post p{font-size:15.5px}
+
+  /* chamada final e rodapé */
+  .cta-panel h2{font-size:clamp(23px,6.4vw,27px)}
+  footer{padding-block:52px 28px}
+  .foot{grid-template-columns:1fr 1fr;gap:28px 20px}
+  .foot > div:first-child{grid-column:1/-1}
+  .foot h2{font-size:clamp(23px,6.4vw,27px)}
+  .foot ul{font-size:15.5px}
+  .legal{margin-top:36px}
+}
+
+/* clientes: título com respiro lateral e logos menores */
+@media (max-width:600px){
+  .clients{padding-block:40px}
+  .clients .h-small{font-size:18px;margin-bottom:22px;padding-inline:18px}
+  .marquee .logo{width:150px;height:68px;padding:10px 22px}
+  .marquee .logo img{max-height:38px;max-width:104px}
+}
+
+/* telas bem estreitas (iPhone SE, Android pequeno) */
+@media (max-width:370px){
+  .display{font-size:36px}
+  .h2{font-size:26px}
+  .num strong{font-size:42px}
+  .presto blockquote{font-size:18px}
+  .foot{grid-template-columns:1fr}
+  .prob-art .chips{gap:4px}
+  .prob-art .chips span{padding:5px 7px;font-size:11.5px}
+}
