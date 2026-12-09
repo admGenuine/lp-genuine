@@ -118,3 +118,20 @@
 .vcase.playing .vbox::after,.vcase.playing .vcap{opacity:0}
 @media (min-width:840px){ .vcap{padding:var(--sp-6);font-size:var(--fs-h3);line-height:var(--lh-heading);font-weight:var(--fw-light)} }
 .vplay{z-index:2}
+
+/* ---------- implementação no celular: um card de cada vez ao rolar (empilhamento) ---------- */
+@media (max-width:760px){
+  .impl-grid{border-top:0;padding-top:0;gap:32svh;padding-bottom:var(--sp-8)}
+  .impl-grid > div,.impl-grid > div:first-child,.impl-grid > div + div{position:sticky;top:var(--sp-6);min-height:220px;padding:var(--sp-6) var(--card-pad);border:1px solid var(--c-line);border-top:1px solid var(--c-line);border-radius:var(--r-lg);background:var(--c-bg);box-shadow:var(--shadow-float);gap:var(--sp-3);align-content:start}
+  .impl-grid > div:nth-child(2){top:calc(var(--sp-6) + var(--sp-3))}
+  .impl-grid > div:nth-child(3){top:calc(var(--sp-6) + var(--sp-6))}
+  .impl-grid h3{font-size:var(--fs-h3);line-height:var(--lh-heading);font-weight:var(--fw-regular)}
+}
+
+/* ---------- calculadora no celular: dois campos por linha, como no computador ---------- */
+@media (max-width:760px){
+  .calc-fields{grid-template-columns:1fr 1fr;gap:var(--sp-4) var(--sp-3)}
+  .calc-fields .field{display:flex;flex-direction:column;justify-content:space-between;gap:var(--sp-2)}
+  .calc-fields label{font-size:var(--fs-small);line-height:var(--lh-small)}
+  .calc-fields input{width:100%;min-height:var(--field-h);font-size:var(--field-fs)}
+}
