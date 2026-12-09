@@ -52,4 +52,38 @@
   }
   ids.forEach(function(id){el[id].addEventListener('input',calc);});
   calc();
+
+  // Seções presas (referência Human): a rolagem troca o item ativo, a imagem e as barrinhas
+  document.querySelectorAll('[data-pin]').forEach(function(sec){
+    var stage=sec.querySelector('.pin-stage'), items=[].slice.call(sec.querySelectorAll('.pin-item')),
+        frames=[].slice.call(sec.querySelectorAll('.pin-frame')), bars=[].slice.call(sec.querySelectorAll('.pin-bars i')),
+        num=sec.querySelector('.pin-num'), name=sec.querySelector('.pin-name'),
+        list=sec.querySelector('.pin-list'), box=sec.querySelector('.pin-listbox'), n=items.length, cur=-1, ticking=false;
+    function set(i){
+      if(i===cur)return; cur=i;
+      items.forEach(function(it,k){it.classList.toggle('on',k===i);});
+      frames.forEach(function(f,k){f.classList.toggle('on',k===i);});
+      bars.forEach(function(b,k){b.classList.toggle('on',k===i);});
+      if(num)num.textContent=(i<9?'0':'')+(i+1);
+      if(name)name.textContent=items[i].querySelector('.t').textContent;
+      var max=Math.max(0,list.scrollHeight-box.clientHeight), off=Math.min(items[i].offsetTop-items[0].offsetTop,max);
+      list.style.transform='translateY('+(-off)+'px)';
+    }
+    function update(){
+      ticking=false;
+      var total=stage.offsetHeight-window.innerHeight; if(total<=0){set(0);return;}
+      var p=Math.min(0.9999,Math.max(0,-stage.getBoundingClientRect().top/total));
+      set(Math.floor(p*n));
+    }
+    window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(update);}},{passive:true});
+    window.addEventListener('resize',function(){cur=-1;update();});
+    items.forEach(function(it,k){
+      it.querySelector('button').addEventListener('click',function(){
+        var total=stage.offsetHeight-window.innerHeight, top=stage.getBoundingClientRect().top+window.scrollY;
+        var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        window.scrollTo({top:top+total*(k+0.5)/n,behavior:reduce?'auto':'smooth'});
+      });
+    });
+    update();
+  });
 })();
