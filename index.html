@@ -54,8 +54,10 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="icon" type="image/svg+xml" href="./images/simbolo-genuine.svg">
+    <link rel="stylesheet" href="./tokens.css">
     <link rel="stylesheet" href="./site.css">
     <link rel="stylesheet" href="./ia.css">
+    <link rel="stylesheet" href="./hero.css">
     <!-- Meta Pixel Code -->
     <script>
     !function(f,b,e,v,n,t,s)
@@ -71,7 +73,7 @@
     </script>
     <!-- End Meta Pixel Code -->
 </head>
-<body>
+<body class="over-hero">
     <noscript><img height="1" width="1" style="display:none"
     src="https://www.facebook.com/tr?id=1581802199786484&ev=PageView&noscript=1"
     /></noscript>
@@ -109,32 +111,34 @@
 
 <main id="topo">
 
-<!-- PARTE 1 · HERO + FORMULÁRIO -->
-<section class="hero" id="formulario">
-  <div class="wrap hero-grid">
-    <div class="intro">
-      <span class="pill">Para indústrias e distribuidoras que faturam acima de <b>R$ 500 mil/mês</b></span>
-      <h1 class="display">Venda mais com o time que você já tem</h1>
-      <p class="lead">A Genuine constrói o sistema da sua empresa, sob medida e com IA: pedidos, estoque, financeiro, atendimento e painéis num lugar só, no lugar de planilhas e de várias ferramentas pagas.</p>
+<!-- HERO -->
+<section class="hx" aria-label="Apresentação">
+  <picture class="hx-media">
+    <source media="(min-width:840px)" srcset="./images/rafael-palestra.jpg" width="1400" height="933">
+    <img src="./images/rafael-microfone.jpg" width="1120" height="1400" alt="Rafael Liz, da Genuine, falando ao microfone para empresários" fetchpriority="high">
+  </picture>
+  <div class="hx-scrim" aria-hidden="true"></div>
+  <div class="wrap hx-body">
+    <p class="hx-kicker">Para indústrias e distribuidoras</p>
+    <h1 class="hx-title">Venda mais com o time que você já tem</h1>
+    <p class="hx-sub">Sistema próprio com IA, implantado na sua empresa pelo nosso time.</p>
+    <a class="btn hx-cta" href="#formulario">Agendar raio-X gratuito<span class="arw"><svg width="16" height="16"><use href="#arw"/></svg></span></a>
+    <div class="hx-proof">
+      <img src="./images/google-partner-ink.svg" width="120" height="60" alt="Google Partner">
+      <img src="./images/meta-partner-ink.svg" width="120" height="36" alt="Meta Business Partner">
     </div>
-    <div class="more">
-      <ul class="checks">
-        <li><svg width="20" height="20"><use href="#chk"/></svg>Protótipo navegável e conta do retorno antes de assinar</li>
-        <li><svg width="20" height="20"><use href="#chk"/></svg>Um sistema que é seu, no lugar de várias ferramentas pagas</li>
-        <li><svg width="20" height="20"><use href="#chk"/></svg>Atendemos todo o Brasil, com time presencial do diagnóstico à implementação</li>
-      </ul>
-      <div class="partners">
-        <span class="label">Certificados pelas maiores plataformas</span>
-        <img src="./images/google-partner-ink.svg" alt="Google Partner">
-        <img src="./images/meta-partner-ink.svg" alt="Meta Business Partner">
-      </div>
-    </div>
+  </div>
+</section>
 
+<!-- FORMULÁRIO -->
+<section class="lead-sec" id="formulario">
+  <div class="wrap lead-grid">
+    <div class="lead-intro">
+      <span class="pill">Empresas acima de <b>R$&nbsp;500&nbsp;mil/mês</b></span>
+      <h2 class="lead-title">Agende seu raio-X gratuito</h2>
+      <p class="lead-text">Em 45 minutos, mostramos onde sua operação perde mais tempo. Nossa equipe te chama no WhatsApp em até 5 minutos.</p>
+    </div>
     <div class="form-card" id="leadForm">
-      <div class="notice" role="note">
-        <span class="dot" aria-hidden="true"></span>
-        <span><b>Não saia agora.</b>Faltam poucos segundos para a sua operação mudar. Preencha e nossa equipe te chama no WhatsApp em até 5 minutos.</span>
-      </div>
       <iframe src="https://api.leadconnectorhq.com/widget/form/ydO60MUxJ2fwY6OMB2Le"
         id="ydO60MUxJ2fwY6OMB2Le"
         class="lc-form-iframe"
@@ -144,6 +148,11 @@
       </iframe>
       <script src="https://link.msgsndr.com/js/form-embed/v1.js"></script>
     </div>
+    <ul class="checks lead-checks">
+      <li><svg width="20" height="20" aria-hidden="true"><use href="#chk"/></svg>Protótipo navegável e conta do retorno antes de assinar</li>
+      <li><svg width="20" height="20" aria-hidden="true"><use href="#chk"/></svg>Um sistema que é seu, no lugar de várias ferramentas pagas</li>
+      <li><svg width="20" height="20" aria-hidden="true"><use href="#chk"/></svg>Time presencial do diagnóstico à implementação, em todo o Brasil</li>
+    </ul>
   </div>
 </section>
 
@@ -484,8 +493,8 @@
   <div class="wrap">
     <div class="foot">
       <div style="display:grid;gap:20px;align-content:start"><img src="./images/rafael-evento.jpg" alt="Rafael Liz em um evento" loading="lazy" style="width:96px;height:96px;object-fit:cover;object-position:50% 20%;border-radius:50%"><h2>Chegou até o rodapé? Então vamos conversar.</h2></div>
-      <div><h4>Páginas</h4><ul><li><a href="#sistema">O sistema</a></li><li><a href="#como-funciona">Como funciona</a></li><li><a href="#case">Cases</a></li><li><a href="#blog">Blog</a></li><li><a href="#quem-somos">Quem somos</a></li></ul></div>
-      <div><h4>Contato</h4><ul><li>Instagram · LinkedIn</li><li>Curitiba, PR</li><li>Atendemos todo o Brasil</li></ul></div>
+      <div><h3 class="foot-h">Páginas</h3><ul><li><a href="#sistema">O sistema</a></li><li><a href="#como-funciona">Como funciona</a></li><li><a href="#case">Cases</a></li><li><a href="#blog">Blog</a></li><li><a href="#quem-somos">Quem somos</a></li></ul></div>
+      <div><h3 class="foot-h">Contato</h3><ul><li>Instagram · LinkedIn</li><li>Curitiba, PR</li><li>Atendemos todo o Brasil</li></ul></div>
     </div>
     <div class="legal"><img src="./images/genuine-simbolo-ink.svg" alt="Genuine"><span>© 2026 Genuine Digital. Todos os direitos reservados.</span></div>
   </div>

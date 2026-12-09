@@ -1,0 +1,88 @@
+/* ==========================================================================
+   mobile-first-design-system · design tokens
+   Fonte única de valores. Componentes usam var(--token); nunca números soltos.
+   Base: 4px. Layout em múltiplos de 8px; ajustes finos em 4px.
+   Breakpoints (min-width, mobile-first): 360 · 600 · 840 · 1200
+   ========================================================================== */
+:root{
+  /* ---------- cor (identidade Genuine) ---------- */
+  --c-ink:#0A0A0A;          /* texto principal · 19.8:1 sobre branco */
+  --c-ink-soft:#56585D;     /* texto secundário · 7.1:1 sobre branco */
+  --c-muted:#6B6E73;        /* menor cinza p/ texto pequeno · 5.1:1 branco, 4.6:1 painel */
+  --c-faint:#8A8C91;        /* 3.4:1 · SÓ texto >= 24px, ícone decorativo ou borda */
+  --c-line:#E6E6E8;         /* divisórias (decorativas) */
+  --c-line-strong:#8F9196;  /* borda de campo/controle · 3:1 (WCAG 1.4.11) */
+  --c-panel:#F2F2F1;
+  --c-bg:#FFFFFF;
+  --c-brand:#ED1131;        /* vermelho: acento raro; nunca em número/métrica */
+  --c-brand-deep:#B80C26;   /* 6.7:1 com texto branco (o #ED1131 dá 4.4:1: só texto >= 24px) */
+  --c-on-dark:#FFFFFF;
+  --c-on-dark-soft:#C9CBCF; /* 12.2:1 sobre #0A0A0A */
+  --wash:linear-gradient(155deg,#FBF0F0 0%,#F5F5F6 52%,#EDF2F5 100%);
+  --scrim:linear-gradient(180deg,rgba(10,10,10,.28) 0%,rgba(10,10,10,.30) 30%,rgba(10,10,10,.62) 55%,rgba(10,10,10,.86) 100%);
+
+  /* ---------- tipografia ---------- */
+  --font:"Host Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --fw-light:300; --fw-regular:400; --fw-medium:500; --fw-semibold:600;
+
+  /* escala (mobile → desktop via clamp). Corpo nunca < 16px no mobile. */
+  --fs-caption:0.75rem;                              /* 12 · rótulos, legendas */
+  --fs-small:0.875rem;                               /* 14 · apoio, rótulo de campo */
+  --fs-body:1rem;                                    /* 16 · corpo mínimo */
+  --fs-body-lg:clamp(1rem,0.95rem + 0.25vw,1.125rem);/* 16→18 · lead */
+  --fs-title:clamp(1.125rem,1.05rem + 0.35vw,1.25rem);/* 18→20 · título de card */
+  --fs-h3:clamp(1.25rem,1.1rem + 0.6vw,1.5rem);      /* 20→24 */
+  --fs-h2:clamp(1.75rem,1.45rem + 1.4vw,2.75rem);    /* 28→44 */
+  --fs-h1:clamp(2.25rem,1.7rem + 2.6vw,4rem);        /* 36→64 */
+  --fs-display:clamp(2.5rem,1.6rem + 4.4vw,5.5rem);  /* 40→88 · só hero */
+
+  --lh-display:1.04; --lh-heading:1.15; --lh-title:1.3; --lh-body:1.5; --lh-small:1.45;
+  --ls-display:-0.03em; --ls-heading:-0.02em; --ls-body:0;
+  --measure:65ch;          /* largura máx. de texto corrido (45–75ch) */
+  --measure-heading:20ch;
+
+  /* ---------- espaçamento (base 4) ---------- */
+  --sp-0:0; --sp-1:4px; --sp-2:8px; --sp-3:12px; --sp-4:16px; --sp-5:20px; --sp-6:24px;
+  --sp-8:32px; --sp-10:40px; --sp-12:48px; --sp-16:64px; --sp-20:80px; --sp-24:96px; --sp-32:128px;
+
+  /* papéis de espaçamento */
+  --gutter:16px;                 /* margem lateral (320–359) */
+  --stack-xs:var(--sp-2);        /* rótulo ↔ campo, título ↔ meta */
+  --stack-sm:var(--sp-3);        /* título ↔ texto */
+  --stack-md:var(--sp-6);        /* bloco ↔ bloco dentro da seção */
+  --stack-lg:var(--sp-10);       /* cabeçalho da seção ↔ conteúdo */
+  --section-y:var(--sp-16);      /* respiro vertical da seção (mobile) */
+  --card-pad:var(--sp-5);
+  --grid-gap:var(--sp-4);
+
+  /* ---------- toque e controles ---------- */
+  --tap-min:44px;          /* mínimo Genuine (HIG). WCAG AA aceita 24, mas não usamos */
+  --tap:48px;              /* padrão de botão/campo (Material) */
+  --tap-hero:56px;         /* CTA principal */
+  --tap-gap:var(--sp-2);   /* espaço mínimo entre alvos */
+  --btn-px:var(--sp-6);
+  --field-h:48px;
+  --field-fs:1rem;         /* 16px: impede zoom automático no iOS */
+
+  /* ---------- forma, sombra, movimento ---------- */
+  --r-sm:8px; --r-md:14px; --r-lg:22px; --r-pill:999px;
+  --shadow-float:0 12px 32px -12px rgba(10,10,10,.35);
+  --dur-fast:160ms; --dur:240ms; --dur-slow:480ms;
+  --ease:cubic-bezier(.2,.7,.2,1);
+
+  /* ---------- camadas ---------- */
+  --z-nav:50; --z-sticky:40; --z-overlay:60;
+
+  /* ---------- áreas seguras ---------- */
+  --safe-b:env(safe-area-inset-bottom,0px);
+  --safe-t:env(safe-area-inset-top,0px);
+}
+
+@media (min-width:360px){ :root{ --gutter:20px; } }
+@media (min-width:600px){ :root{ --gutter:24px; --section-y:var(--sp-20); --card-pad:var(--sp-6); --grid-gap:var(--sp-5); } }
+@media (min-width:840px){ :root{ --gutter:32px; --section-y:var(--sp-24); --stack-lg:var(--sp-12); --grid-gap:var(--sp-6); } }
+@media (min-width:1200px){ :root{ --gutter:40px; --section-y:var(--sp-32); --card-pad:var(--sp-8); } }
+
+@media (prefers-reduced-motion:reduce){
+  :root{ --dur-fast:0ms; --dur:0ms; --dur-slow:0ms; }
+}

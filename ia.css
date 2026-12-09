@@ -192,7 +192,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   .hero .checks li{font-size:14px;line-height:1.4;gap:9px;grid-template-columns:18px 1fr}
   .hero .checks svg{width:17px;height:17px;margin-top:1px}
   .hero .partners{margin:14px 0 0;gap:4px 16px;flex-wrap:nowrap;align-items:center}
-  .hero .partners .label{width:auto;font-size:11px;line-height:1.3;max-width:86px;flex:none}
+  .hero .partners .label{width:auto;font-size:12px;line-height:1.3;max-width:86px;flex:none}
   .partners img[src*='google']{height:48px}
   .partners img[src*='meta']{height:27px}
   .hero .form-card{margin-top:28px}
@@ -220,13 +220,13 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   .prob-note b{grid-column:2}
   .prob-art{aspect-ratio:5/4}
   .prob-art .sheet{left:7%;top:8%;width:78%}
-  .sheet-bar{padding:8px 10px;font-size:11px}
+  .sheet-bar{padding:8px 10px;font-size:12px}
   .sheet-grid i{height:20px}
   .sheet-grid i:nth-child(n+25){display:none}
   .prob-art .note{right:5%;top:36%;width:44%;padding:10px 11px;font-size:12.5px}
   .prob-art .bubble{left:6%;top:auto;bottom:54px;padding:9px 12px;font-size:12.5px}
   .prob-art .chips{left:12px;right:12px;bottom:12px;gap:5px;flex-wrap:nowrap;justify-content:center}
-  .prob-art .chips span{padding:5px 9px;font-size:11.5px;white-space:nowrap}
+  .prob-art .chips span{padding:5px 9px;font-size:12px;white-space:nowrap}
 
   /* o sistema: só o título; o card tocado abre */
   .sys-head{margin-bottom:20px;gap:8px}
@@ -260,7 +260,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   .impl-grid{padding-top:18px;gap:18px}
   .impl-grid > div{gap:6px}
   .impl-grid > div + div{padding-top:18px}
-  .impl-grid .k{font-size:11px}
+  .impl-grid .k{font-size:12px}
   .impl-grid h3{font-size:18px;font-weight:400}
   .impl-grid p{font-size:14.5px;line-height:1.5}
 
@@ -292,11 +292,11 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   .vplay{width:46px;height:46px;margin:-23px 0 0 -23px}
   .balloon{padding:12px 12px 11px;gap:6px;border-radius:12px}
   .balloon::before{left:18px;width:12px;height:12px;top:-6px}
-  .balloon .who{font-size:11.5px}
+  .balloon .who{font-size:12px}
   .balloon q,.balloon .res{font-size:15px;line-height:1.3}
   .balloon .by{font-size:12px}
   .balloon .tags{gap:4px}
-  .balloon .tags span{font-size:10.5px;padding:3px 7px}
+  .balloon .tags span{font-size:12px;padding:3px 7px}
   .case-card{padding:20px 18px;gap:10px;border-radius:var(--r-md)}
   .case-card .big{font-size:clamp(24px,7vw,28px)}
   .case-card .sub{font-size:14px;margin-top:-4px}
@@ -361,6 +361,6 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   .foot{grid-template-columns:1fr}
   .prob-list h3{font-size:14.5px}
   .prob-art .chips{gap:4px}
-  .prob-art .chips span{padding:5px 7px;font-size:11px}
+  .prob-art .chips span{padding:5px 7px;font-size:12px}
   .balloon q,.balloon .res{font-size:14px}
 }
