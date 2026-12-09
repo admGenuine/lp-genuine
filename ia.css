@@ -182,21 +182,20 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   .lead{font-size:15.5px;line-height:1.55}
   .muted{font-size:15px}
 
-  /* hero: título, frase curta e selos visíveis na primeira tela */
-  .hero{padding-block:28px 52px}
-  .hero .pill{font-size:clamp(10.5px,3.1vw,12.5px);padding:6px 12px;white-space:nowrap;border-radius:999px;max-width:100%}
-  .hero .intro h1{margin:18px 0 12px}
-  .display{font-size:clamp(34px,9.4vw,38px);line-height:1.06}
-  .hero .lead{font-size:16px;text-wrap:pretty}
-  .hero .more{display:flex;flex-direction:column}
-  .hero .partners{order:-1;margin:20px 0 0;gap:6px 18px;flex-wrap:nowrap}
-  .hero .partners .label{width:auto;font-size:11.5px;line-height:1.3;max-width:92px;flex:none}
-  .partners img[src*='google']{height:58px}
-  .partners img[src*='meta']{height:32px}
-  .hero .checks{margin-top:22px;gap:10px}
-  .hero .checks li{font-size:15px;line-height:1.45;gap:10px;grid-template-columns:20px 1fr}
-  .hero .checks svg{width:18px;height:18px;margin-top:2px}
-  .hero .form-card{margin-top:30px}
+  /* hero: mesmo conteúdo e ordem, compacto para caber numa tela com os selos */
+  .hero{padding-block:18px 48px}
+  .hero .pill{font-size:12px;padding:6px 12px;border-radius:12px;white-space:normal;line-height:1.35}
+  .hero .intro h1{margin:14px 0 10px}
+  .display{font-size:clamp(32px,9.2vw,38px);line-height:1.05}
+  .hero .lead{font-size:15px;line-height:1.48;text-wrap:pretty}
+  .hero .checks{margin-top:14px;gap:7px}
+  .hero .checks li{font-size:14px;line-height:1.4;gap:9px;grid-template-columns:18px 1fr}
+  .hero .checks svg{width:17px;height:17px;margin-top:1px}
+  .hero .partners{margin:14px 0 0;gap:4px 16px;flex-wrap:nowrap;align-items:center}
+  .hero .partners .label{width:auto;font-size:11px;line-height:1.3;max-width:86px;flex:none}
+  .partners img[src*='google']{height:48px}
+  .partners img[src*='meta']{height:27px}
+  .hero .form-card{margin-top:28px}
 
   /* números lado a lado */
   .nums{padding-block:44px}
@@ -337,6 +336,14 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   .foot h2{font-size:clamp(22px,6vw,25px)}
   .foot ul{font-size:15px}
   .legal{margin-top:32px}
+}
+
+/* telas baixas (iPhone SE): hero mais justo para os selos caberem */
+@media (max-width:760px) and (max-height:620px){
+  .display{font-size:30px}
+  .hero h1{max-width:none}
+  .hero .lead{font-size:14px}
+  .hero .checks li{font-size:13.5px}
 }
 
 /* clientes: título com respiro lateral e logos menores */
