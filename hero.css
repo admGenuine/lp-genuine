@@ -79,3 +79,45 @@
 /* 320px: post-it não encosta no balão */
 @media (max-width:359px){ .prob-art .note{top:24%} }
 .prob-note{max-width:var(--measure)}
+
+/* ---------- método no celular: o mesmo gráfico horizontal, menor, com legenda ---------- */
+.bt-num,.bt-legend{display:none}
+@media (max-width:760px){
+  .bowtie-h{display:block}
+  .bowtie-v{display:none}
+  .bowtie-h .bt-stage,.bowtie-h .pz{display:none}
+  .bowtie-h .bt-num{display:inline;font-family:var(--font);font-size:46px;font-weight:var(--fw-medium);fill:var(--c-ink)}
+  .bowtie-h .bt-venda{font-size:30px}
+  .bt-legend{display:grid;gap:var(--sp-4);margin-top:var(--sp-6)}
+  .bt-legend ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(4,auto);grid-auto-flow:column;gap:var(--sp-2) var(--sp-4)}
+  .bt-legend ol li{display:flex;align-items:center;gap:var(--sp-2);font-size:var(--fs-small);line-height:var(--lh-small);color:var(--c-ink)}
+  .bt-legend ol b{flex:none;width:24px;height:24px;border-radius:50%;border:1px solid var(--c-line-strong);display:grid;place-items:center;font-size:var(--fs-caption);font-weight:var(--fw-medium)}
+  .bt-legend ol li.v b{background:var(--c-ink);border-color:var(--c-ink);border-radius:var(--sp-1);width:16px;height:24px}
+  .bt-legend ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:var(--sp-2)}
+  .bt-legend ul li{font-size:var(--fs-caption);line-height:1;padding:var(--sp-2) var(--sp-3);border-radius:var(--r-pill);background:var(--c-panel);color:var(--c-ink-soft)}
+}
+
+/* ---------- como funciona no celular: mesma linha do tempo alternada do computador ---------- */
+@media (max-width:760px){
+  .tl{gap:var(--sp-6);padding:var(--sp-2) 0}
+  .tl::before{left:50%}
+  .tl .tl-row{grid-template-columns:minmax(0,1fr) 28px minmax(0,1fr);column-gap:var(--sp-2)}
+  .tl .tl-label{display:block;font-size:var(--fs-caption);line-height:var(--lh-small);letter-spacing:0}
+  .tl .tl-cap{display:none}
+  .tl .tl-dot{width:28px;height:28px;font-size:var(--fs-caption)}
+  .tl .tl-r .tl-label{grid-column:1;justify-self:end;text-align:right}
+  .tl .tl-r .tl-dot{grid-column:2}
+  .tl .tl-r .tl-pill{grid-column:3;justify-self:stretch}
+  .tl .tl-l .tl-pill{grid-column:1;justify-self:stretch}
+  .tl .tl-l .tl-dot{grid-column:2}
+  .tl .tl-l .tl-label{grid-column:3;justify-self:start}
+  .tl .tl-pill{max-width:none;border-radius:var(--r-md);padding:var(--sp-3)}
+  .tl .tl-pill h3{font-size:var(--fs-small);line-height:var(--lh-title)}
+  .tl .tl-pill p{font-size:var(--fs-small);line-height:var(--lh-small);margin-top:var(--sp-1)}
+  .js .tl .tl-row.hide{transform:translateX(16px)}
+}
+@media (max-width:359px){
+  .tl .tl-pill{padding:var(--sp-2) var(--sp-3) var(--sp-3)}
+  .tl .tl-row{column-gap:var(--sp-1)}
+  .js .tl .tl-row.tl-l.hide{transform:translateX(-16px)}
+}
