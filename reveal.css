@@ -1,0 +1,5 @@
+/* Entrada suave dos blocos ao rolar (só com JS; sem movimento se o usuário pedir menos movimento) */
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity 700ms var(--ease),transform 700ms var(--ease);transition-delay:var(--rv-d,0ms)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv-fade{transform:none}
+@media (prefers-reduced-motion:reduce){ .js .rv{opacity:1;transform:none;transition:none} }

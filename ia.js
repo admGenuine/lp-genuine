@@ -87,4 +87,32 @@
     });
     update();
   });
+  // Entrada suave dos blocos: cada grupo aparece ao entrar na tela, com pequeno atraso entre irmãos
+  (function(){
+    var groups=[
+      ['.nums-lead, .nums-row .num',0],
+      ['#metodo .method-head, #metodo .bowtie-wrap, #metodo .org-base',0],
+      ['#como-funciona .steps-head',0],
+      ['#calculadora .calc-in, #calculadora .calc-out',1],
+      ['#case .h2, #case .vcase, #case .case-card',1],
+      ['#quem-somos .about-text, #quem-somos .photos figure',1],
+      ['#faq .faq-grid > div:first-child, #faq details',1],
+      ['#blog .section-head, #blog .post',1],
+      ['.cta-panel',0],
+      ['.clients .marquee',0]
+    ];
+    var els=[];
+    groups.forEach(function(g){
+      var list=[].slice.call(document.querySelectorAll(g[0]));
+      list.forEach(function(el,i){
+        el.classList.add('rv'); if(el.classList.contains('marquee'))el.classList.add('rv-fade');
+        el.style.setProperty('--rv-d',(g[1]?Math.min(i,5)*90:Math.min(i,3)*60)+'ms'); els.push(el);
+      });
+    });
+    if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in');});return;}
+    var io=new IntersectionObserver(function(ents){
+      ents.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+    },{rootMargin:'0px 0px -8% 0px',threshold:0});
+    els.forEach(function(e){io.observe(e);});
+  })();
 })();
