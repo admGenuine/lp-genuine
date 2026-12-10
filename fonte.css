@@ -1,0 +1,4 @@
+/* Teste: fonte da Human Academy (Google Sans, OFL, Google Fonts) */
+:root{--font:"Google Sans","Helvetica Neue",Helvetica,Arial,sans-serif}
+h1,h2,.display,.hx-title,.h2,.pin-title,.lead-title,.impl-title,.cta-panel h2,.foot h2{letter-spacing:-0.04em}
+.pin-item .t,.case-card .big,.num strong,.calc-out strong{letter-spacing:-0.035em}
