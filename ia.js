@@ -115,4 +115,17 @@
     },{rootMargin:'0px 0px -8% 0px',threshold:0});
     els.forEach(function(e){io.observe(e);});
   })();
+  // Vídeo do hero: só baixa depois que a página carregou, e não baixa com economia de dados,
+  // conexão lenta ou "reduzir movimento". Pausa quando o hero sai da tela.
+  (function(){
+    var v=document.querySelector('.hx-video'); if(!v)return;
+    var c=navigator.connection||{};
+    if(c.saveData || /(^|-)2g$/.test(c.effectiveType||'') || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    v.addEventListener('playing',function(){v.classList.add('on');});
+    function start(){ v.preload='auto'; v.load(); var p=v.play(); if(p&&p.catch)p.catch(function(){}); }
+    if(document.readyState==='complete') setTimeout(start,400); else window.addEventListener('load',function(){setTimeout(start,400);});
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){es.forEach(function(e){ if(!v.classList.contains('on'))return; if(e.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){});} else v.pause(); });}).observe(v);
+    }
+  })();
 })();
