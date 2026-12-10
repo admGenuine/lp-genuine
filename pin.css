@@ -115,17 +115,19 @@ html:not(.js) .pin-frame:first-child{opacity:1;transform:none}
 @media (min-width:840px){ .pin-screen{padding-top:var(--sp-12)} }
 
 /* ---------- "Um sistema que é seu" em fundo branco ---------- */
-.pin-sys{background:var(--c-bg);color:var(--c-ink)}
-.pin-sys .pin-screen{background:var(--c-bg)}
-.pin-sys .pin-sub,.pin-sys .pin-legend,.pin-sys .pin-item .n,.pin-sys .pin-item .d{color:var(--c-ink-soft)}
-.pin-sys .pin-name{color:var(--c-ink)}
-.pin-sys .pin-bars i{background:rgba(10,10,10,.12)}
-.pin-sys .pin-bars i.on{background:var(--c-ink)}
-.pin-sys .pin-item button{border-top-color:var(--c-line)}
-.pin-sys .pin-item button:focus-visible{outline-color:var(--c-ink)}
-.pin-sys .pin-frames{background:var(--c-panel)}
-.pin-sys .ui-frame{background:var(--wash)}
-.pin-sys .ui{box-shadow:0 24px 48px -24px rgba(10,10,10,.28);border:1px solid var(--c-line)}
+.pin-light{background:var(--c-bg);color:var(--c-ink)}
+.pin-light .pin-screen{background:var(--c-bg)}
+.pin-light .pin-sub,.pin-light .pin-legend,.pin-light .pin-item .n,.pin-light .pin-item .d{color:var(--c-ink-soft)}
+.pin-light .pin-name{color:var(--c-ink)}
+.pin-light .pin-bars i{background:rgba(10,10,10,.12)}
+.pin-light .pin-bars i.on{background:var(--c-ink)}
+.pin-light .pin-item button{border-top-color:var(--c-line)}
+.pin-light .pin-item button:focus-visible{outline-color:var(--c-ink)}
+.pin-light .pin-frames{background:var(--c-panel)}
+.pin-light .ui-frame{background:var(--wash)}
+.pin-light .ui{box-shadow:0 24px 48px -24px rgba(10,10,10,.28);border:1px solid var(--c-line)}
 /* a parte presa solta logo depois que o último item acende */
 .pin-list{padding-bottom:12svh}
 @media (min-width:840px){ .pin-list{padding-bottom:32vh} }
+/* títulos das seções presas um pouco menores no computador */
+@media (min-width:840px){ .pin-title{font-size:clamp(1.75rem,1.2rem + 1.2vw,2.5rem);max-width:28ch} }
