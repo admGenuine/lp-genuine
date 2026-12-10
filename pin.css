@@ -131,3 +131,9 @@ html:not(.js) .pin-frame:first-child{opacity:1;transform:none}
 @media (min-width:840px){ .pin-list{padding-bottom:32vh} }
 /* títulos das seções presas um pouco menores no computador */
 @media (min-width:840px){ .pin-title{font-size:clamp(1.75rem,1.2rem + 1.2vw,2.5rem);max-width:28ch} }
+/* celular: a trava solta assim que o texto do último item passa para trás da imagem */
+@media (max-width:839px){
+  .pin-list{padding-bottom:0}
+  .pin-item:last-child button{padding-bottom:0}
+  .pin{padding-bottom:var(--sp-12)}
+}
