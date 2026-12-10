@@ -135,5 +135,5 @@ html:not(.js) .pin-frame:first-child{opacity:1;transform:none}
 @media (max-width:839px){
   .pin-list{padding-bottom:0}
   .pin-item:last-child button{padding-bottom:0}
-  .pin{padding-bottom:var(--sp-12)}
+  .pin{padding-bottom:var(--sp-4)}
 }
